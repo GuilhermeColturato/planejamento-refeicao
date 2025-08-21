@@ -1,0 +1,40 @@
+Vantagens dos Sistemas Especialistas
+Conhecimento especializado acessível: permitem que o conhecimento de especialistas seja usado por pessoas não-especialistas.
+
+
+Consistência nas decisões: não sofrem de variações humanas como cansaço ou esquecimento.
+
+
+Explicabilidade: geralmente fornecem explicações claras baseadas nas regras.
+
+
+Automatização de tarefas específicas: podem apoiar diagnósticos, recomendações e análises de forma confiável.
+
+
+Limitações dos Sistemas Especialistas
+Domínio restrito: só funcionam bem dentro do escopo das regras programadas.
+
+
+Dificuldade de atualização: ajustar ou expandir a base de conhecimento pode ser trabalhoso.
+
+
+Dependência do conhecimento humano inicial: se o especialista não consegue formalizar as regras, o sistema fica limitado.
+
+
+Falta de aprendizado automático: diferente de técnicas modernas de IA, não aprendem com novos dados sozinhos.
+
+
+Evolução com os avanços em IA
+Integração com Machine Learning: sistemas especialistas podem ser combinados com aprendizado de máquina, tornando-se híbridos (ex.: aprendizado para sugerir novas regras).
+
+
+Processamento de Linguagem Natural (NLP): interfaces mais intuitivas para o usuário, que pode interagir em linguagem natural.
+
+
+IA explicável (XAI): manter a característica de interpretabilidade mesmo quando usados junto com redes neurais ou outros modelos complexos.
+
+
+Uso em Big Data: integração com bases grandes de dados para aumentar precisão das recomendações.
+
+
+
